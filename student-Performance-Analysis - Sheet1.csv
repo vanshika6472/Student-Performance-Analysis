@@ -1,0 +1,17 @@
+Student_ID,Name,Department,Age,Attendence,Assignment,Midterm,Final,Study Hour,Staisfaction,ELIGIBLE/NOT,AVERAGE,TOTAL
+101,Ananya,Female,20,92,18,42,78,6,4,No,46,138
+102,Rahul,Male,21,85,16,38,72,5,3,Yes,42,126
+103,Priya,Female,20,95,19,45,88,8,5,No,51,152
+104,Arjun,Male,22,78,14,32,65,4,3,Yes,37,111
+105,Sneha,Female,21,89,17,40,81,7,4,Yes,46,138
+106,Vikash,Male,20,91,18,41,85,7,5,No,48,144
+107,Neha,Female,22,82,15,35,70,5,3,Yes,40,120
+108,Amit,Male,21,88,17,39,76,6,4,Yes,44,132
+109,Riya,Female,20,97,20,47,92,9,5,No,53,159
+110,Karan,Male,23,74,13,30,61,3,2,Yes,35,104
+111,Pooja,Female,21,86,16,37,74,5,4,Yes,42,127
+112,Rohit,Male,22,80,14,34,68,4,3,Yes,39,116
+113,Meera,Female,20,93,19,44,86,8,5,No,50,149
+114,Suresh,Male,23,76,15,31,63,4,2,Yes,36,109
+115,Kavya,Female,22,90,18,43,82,7,4,Yes,48,143
+,Ananya,Female,,,,,,,,,,
